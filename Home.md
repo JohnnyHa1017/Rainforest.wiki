@@ -30,7 +30,7 @@ Welcome to the Rainforest wiki!
 - As a logged-in user, I want to log out via a log-out button in the navigation bar.
 - While on any page of the site, clicking the log-out button should log me out of my account and redirect me to the landing page.
 
-#### Reviews
+### Reviews
 > Create, Read, Update, Delete
 
 ##### Create Review
@@ -51,7 +51,7 @@ Welcome to the Rainforest wiki!
 - As a logged-in user, I want to delete my existing review by clicking a 'Delete' button.
     - A `'Delete'` button next to my review should allow me to remove it from the product page.
 
-#### Cart
+### Cart
 > Create, Read, Update, Delete
 
 ##### Create Cart

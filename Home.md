@@ -69,7 +69,7 @@
 - While I'm the logged-in user, I want to be able to delete products from my cart with a delete button.
     - Clicking 'Delete' should update the subtotal and remove the item(s) from the cart.
 
-### Feature Overview and MVP List
+### MVP Feature List
 > Quick and General Rundown of features available to Rainforest
 
 #### Reviews

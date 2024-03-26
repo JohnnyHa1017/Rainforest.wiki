@@ -54,46 +54,46 @@ Welcome to the Rainforest wiki!
 #### Cart
 > Create, Read, Update, Delete
 
-**Create Cart**:
+### Create Cart:
 - As a logged-in user, I want to be able to add products to my cart.
     - On the `/product/:productId` page, there should be an `'Add to Cart'` button for adding products.
 
-**Read Cart**:
+### Read Cart:
 - In my navigation bar, I should be able to view my cart in detail (Product(s), Quantity, Subtotal).
     - Clicking on the `'View Cart'` button should redirect me to `/user/:userId/cart`, displaying all items in my cart.
 
-**Update Cart**:
+### Update Cart:
 - As a logged-in user, I want to update my cart item quantity.
     - Typing in a number into a text box or clicking the `'+/ -'` key and clicking `'Update'` should adjust the quantity and subtotal of my cart.
 
-**Delete Cart**:
+### Delete Cart:
 - While I'm the logged-in user, I want to be able to delete products from my cart with a delete button.
     - Clicking 'Delete' should update the subtotal and remove the item(s) from the cart.
 
 ### Feature Overview
 > Quick and General Rundown of features available to Rainforest
 
-- **Reviews**:
+### Reviews:
   - Logged-in users can create, view, edit, and delete their reviews.
     - Logged-out users can view all reviews.
 
-- **Cart**:
+### Cart:
   - Logged-in users can create, view, edit, and delete items within their cart.
 
-- **Order History (Bonus)**:
+### Order History (Bonus):
   - Logged-in users can view their order history once a cart has been checked out.
     - Redirecting them to `/user/:userId/orders`
 
-- **Search (Bonus)**:
+### Search (Bonus):
   - Users can search for specific products and category of product(s).
     - This feature should work regardless if they're logged in or logged out.
 
-### Wireframing
+### Wireframing:
 > Below will be a general styling of the Landing Page (Left)
 
 > Listed below we have a general overview and styling of the Shopping Cart Page (Right)
 
-###Note:
+### Note:
 - Additional features such as:
     - `Prime Video`
     - `Offers`
@@ -105,7 +105,7 @@ Welcome to the Rainforest wiki!
 
 [![Screenshot-2024-03-25-at-11-11-05-PM.png](https://i.postimg.cc/t4tnjMcT/Screenshot-2024-03-25-at-11-11-05-PM.png)](https://postimg.cc/hXvt8pcW)
 
-### Example Review Modal
+### Example Review Modal:
 > Below is an example of the Review Window to be populated
 
 [![Screenshot-2024-03-25-at-11-12-38-PM.png](https://i.postimg.cc/JzWHSLPv/Screenshot-2024-03-25-at-11-12-38-PM.png)](https://postimg.cc/RNX0njrL)
